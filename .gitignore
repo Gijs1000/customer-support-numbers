@@ -1,0 +1,13 @@
+# VS Code Settings
+.vscode
+
+# Python cache
+__pycache__
+
+# Instance folder for Flask
+instance
+
+# Environment
+.env
+
+
